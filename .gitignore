@@ -1,0 +1,22 @@
+# Go
+backend/bin/
+*.test
+coverage.out
+
+# Env
+.env
+.env.*
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Keep the assignment brief out of the public repo
+*.pdf
+
+# Personal notes for the Loom recording
+LOOM_SCRIPT.md
+
+# Local Claude Code config
+.claude/
